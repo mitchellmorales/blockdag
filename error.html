@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-gradient-to-br from-gray-900 to-black">
+
+<head>
+    <title>Web3 Wallets | Error</title>
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta name="description" content="A decentralized platform and network that blends Blockchain with DeFi." />
+    <!-- <script src="https://cdn.tailwindcss.com" defer></script> -->
+    <link rel="stylesheet" href="tailwind.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Anek+Malayalam:wdth,wght@75..125,100..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+    </style>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2152/2152539.png" type="image/png" />
+    <style>
+        body {
+            font-family: "DM Sans", sans-serif;
+            font-size: 9pt;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .logo-text {
+            font-family: "Anek Malayalam", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen text-white">
+    <style>
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 0;
+            background: linear-gradient(120deg, #3a1c00 0%, #000000 100%);
+            opacity: 0.12;
+            pointer-events: none;
+            animation: gradientMove 12s ease-in-out infinite alternate;
+        }
+
+        @keyframes gradientMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            100% {
+                background-position: 100% 50%;
+            }
+        }
+    </style>
+    <div class="w-embed w-script">
+        <script src="https://widgets.coingecko.com/gecko-coin-price-marquee-widget.js"></script>
+        <gecko-coin-price-marquee-widget locale="en" dark-mode="true"
+            coin-ids="sui,ethereum,fartcoin,bitcoin,pi-network,compound-governance-token,solana,dexe,sudeng,qubic-network,gunz,berachain-bera,acet-token"
+            initial-currency="usd"></gecko-coin-price-marquee-widget>
+    </div>
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-16 ">
+            <div class="flex justify-center mb-6">
+                <img src="https://cdn-icons-png.flaticon.com/512/2152/2152539.png" class="w-20 h-20 drop-shadow-xl"
+                    alt="Error Icon" />
+            </div>
+            <h1 class="text-5xl font-bold text-white mb-6">
+                Error Occurred
+            </h1>
+            <div
+                class="bg-gray-800/60 backdrop-blur-2xl p-10 rounded-2xl shadow-2xl max-w-2xl mx-auto  border border-gray-700">
+                <div class="text-gray-200 text-xl mb-6 flex items-center justify-center gap-2">
+                    <svg class="w-7 h-7 animate-pulse" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01" />
+                    </svg>
+                    <span>We encountered an issue while processing your request.</span>
+                </div>
+                <div class="space-y-4">
+                    <div class="bg-gray-700/40 backdrop-blur-xl p-6 rounded-xl  border border-gray-700">
+                        <h2 class="text-lg font-semibold text-gray-200 mb-2 flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8v4m0 4h.01" />
+                            </svg>
+                            Error Details
+                        </h2>
+                        <p class="text-gray-300">
+                            The operation could not be completed. Please verify your information and try again.
+                        </p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4 mt-6">
+                        <a href="/wallet.html"
+                            class="flex-1 py-3 px-4 bg-white text-black text-black rounded-xl font-semibold text-lg shadow-md hover:scale-105 hover:shadow-white/10 hover:bg-gray-200 transition-all duration-200 text-center">
+                            Return to Wallet Selection
+                        </a>
+                        <a href="/index.html"
+                            class="flex-1 py-3 px-4 bg-gray-700/60 text-white rounded-xl font-semibold text-lg shadow-md hover:bg-gray-600/70 transition-all duration-200 text-center">
+                            Back to Home
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-gray-800/50 backdrop-blur-xl py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-center md:text-left mb-4 md:mb-0 flex items-center gap-3">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2152/2152539.png"
+                        class="w-10 h-10 rounded-xl shadow-lg bg-white text-black/30 p-1" alt="Web3 Wallets Logo" />
+                    <div>
+                        <h2 class="text-2xl font-extrabold text-white logo-text tracking-wide">Web3 Wallets</h2>
+                        <p class="text-gray-400 text-sm">Connect & Import your favorite wallets</p>
+                    </div>
+                </div>
+                <span class="inline-flex items-center gap-2">
+                    <svg class="w-4 h-4 text-white animate-pulse" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m0 4h.01" />
+                    </svg>
+                    &copy; <span id="year"></span> Blockdag.network. All rights reserved.
+                </span>
+                <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>1
